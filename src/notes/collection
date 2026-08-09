@@ -1,0 +1,26 @@
+collection api: concept
+collection: interface
+collections: class
+
+Iterable -> Collection -> List(ArrayList, LinkedList),
+              Queue(DeQueue),
+              Set(HashSet, LinkedHashSet),
+              Map
+
+List has get() but Collection dont.
+List<Integer> nums = new ArrayList<Integer>();
+Collection<Integer> nums = new ArrayList<Integer>();
+
+*Interface is implemented by the classes.
+
+array, arrayList,
+linkedList,
+stack, queue.
+
+Collection belongs to java.util.*
+
+Set<String> st = new HashSet<>();
+
+map: collection of key & value pairs.
+
+Comparator:interface to sort(compare) vs Comparable

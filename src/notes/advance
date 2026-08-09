@@ -1,0 +1,45 @@
+abstract keyword: abstract method only in abstract class, can't object of abstract class, only reference(extends);
+only declare the abstract method in abstract class.
+Inner class: class inside a class:  School.CommonRoom cr = cam.new CommonRoom();
+can make inner class static.
+anonymous inner class: after creating a object, {} override the implementation.
+abstract anonymous inner class:
+
+Interface: (NOT a class) if only have abstract methods, by default public abstract,
+you need to implements all the methods,
+we can also create variable (by default: final & static)-> defined it
+we can implement multiple interface in a class.
+class to class -> extends
+interface to class -> implements
+interface to interface -> extends
+
+enums: named constants, its a class (inside objects)
+enum if & switch: if & switch statements
+enum can't be extended to any other class
+but we can defined variable, method in a enum class;
+annotations: meta data-> supplement to the compiler: bug fixing (run time).
+
+types of interfaces: normal, functional(SAM), marker
+normal: multiple methods (2 or more).
+functional(Single abstract method [SAM]): only one method. @FunctionalInterface
+marker: no method, blank interface.
+lambda expression: only with functional interface.
+
+types of errors
+1. compile time errors.
+2. runtime errors.
+3. logical errors.
+
+exceptions: handle with try catch.
+there are ArithmeticException, ArrayIndexOutOfBoundsException etc.
+Exception is the parent of all exception.
+with multiple catch blocks parent should be at the bottom.
+Object>Throwable(class)>[Exception | Error]>ThreadDeath|IOError
+-able are interfaces
+with throw you can call the catch block.
+custom exception: class which extends Exception | RuntimeException class.
+throws: ducking the exceptions, use with class.
+checked exception(mandatory catch) and unchecked exception(optional catch).
+
+BufferReader: can take input from anywhere, file, console, network etc. (its a resource, close resources).
+

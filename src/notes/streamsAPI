@@ -1,0 +1,18 @@
+nums.forEach((n) -> System.out.println(n));
+
+stream is a interface.
+it returns a object of stream;
+you change the value, it doesn't mutate the original data.
+you can only use one stream once.
+
+Streams provide some functions: forEach, map, filter, reduce.
+we can use chain of functions its just like js functional progg.
+
+parallelStream is faster than stream because of multi-thread work.
+
+optional class: to handle null pointer exception. Optional<String> str = ...;
+provide a method orElse to handle the error.
+
+method reference: s3.forEach(System.out::println);
+
+constructor reference: .map(Student::new)

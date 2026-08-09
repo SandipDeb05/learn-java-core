@@ -1,0 +1,43 @@
+JVM -> Stack and Heap memory
+variable in class is a reference variable, it holds the reference to the object in heap memory
+primitive variable holds the value directly in stack memory
+when we create an object using new keyword, it is stored in heap memory and reference variable holds the reference to
+that object in stack memory.
+
+Strings: mutable and immutable. By default string are immutable.
+StringBuffer: thread safe, StringBuilder: not thread safe.
+
+OOPS: class, object, encapsulation
+encapsulation: privacy.
+"this" keyword: a reference variable that refers to the current object.
+constructor: special method, used to construct the object initially, can perform overloading.
+default constructor and parameterize constructor.
+static variable: can call the variable without creating the object. (class member)
+static method: same as variable but you can't access a non static var inside a static method.
+but you can pass the object reference.
+static block: initialize only once. runs when you call constructor. runs 1st.
+anonymous object: new School().show();
+is-a & has-a relations (need of inheritance)
+inheritance: one class(child) inherit properties & methods of other class (parent)
+can have multi-level inheritance (class extends other extends another).
+java don't have multiple inheritance.
+child call the constructor of parent by default (default constructor).
+every constructor has super(), use to call the parent(super class) constructor.
+every class in java extends Object class.
+this() execute the constructor of same class
+
+method overriding: child class method preference over the parent class method.
+packages: folders in java.
+access modifiers:
+    public: accessible everywhere.
+    private: same class.
+    Default: (private_protected): same package.
+    protected: same class, same package, diff pkg but sub-class.
+make class public, instance variable private, public or protected method (don't use default).
+
+polymorphism: many behaviour: compileTime (overloading), runTime (overriding).
+dynamic method dispatch: the mechanism in Java where a call to an overridden
+method is resolved at runtime rather than compile time enabling runtime polymorphism
+final keyword: variable: constant, method: can not override, class: no inheritance.
+casting: up casting & down casting: Member mb2a = (Member) mb2 [down casting];
+wrapper: for every primitive type java has a class for it./

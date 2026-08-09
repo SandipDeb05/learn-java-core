@@ -1,0 +1,15 @@
+Thread: the smallest unit of execution within a program.
+extends the class with Thread.
+call with start
+in every thread there should be a start method.
+runs with a scheduler.
+getPriority & setPriority (1 to 10, default is 5).
+
+Runnable vs Thread ?
+
+Race condition:
+with thread work with data that is mutable.
+Thread safe: only one thread can work with that.
+synchronized keyword, only one thread is allowed to work on.
+
+thread states: new (start)->runnable (run())->running (sleep)->waiting, (stop)->dead.
